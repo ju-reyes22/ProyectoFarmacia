@@ -1,0 +1,14 @@
+jul\App.class
+jul\infraestructura\MedicinaRepositorio.class
+jul\infraestructura\MedicinaRepositorioTXT.class
+jul\infraestructura\PacienteRepositorioTXT.class
+jul\dominio\Configuracion.class
+jul\dominio\Medicina.class
+jul\infraestructura\MedicinaRepositorioJSON.class
+jul\aplicacion\MedicinaRepositorioFactory.class
+jul\infraestructura\PacienteRepositorioJSON.class
+jul\dominio\Paciente.class
+jul\presentacion\PacienteConsola.class
+jul\presentacion\MedicinaConsola.class
+jul\presentacion\MedicinaTabla.class
+jul\presentacion\MedicinaVentana.class

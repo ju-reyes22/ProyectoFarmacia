@@ -1,0 +1,14 @@
+C:\Prueba\farmacia\src\main\java\jul\aplicacion\MedicinaRepositorioFactory.java
+C:\Prueba\farmacia\src\main\java\jul\App.java
+C:\Prueba\farmacia\src\main\java\jul\dominio\Configuracion.java
+C:\Prueba\farmacia\src\main\java\jul\dominio\Medicina.java
+C:\Prueba\farmacia\src\main\java\jul\dominio\Paciente.java
+C:\Prueba\farmacia\src\main\java\jul\infraestructura\MedicinaRepositorio.java
+C:\Prueba\farmacia\src\main\java\jul\infraestructura\MedicinaRepositorioJSON.java
+C:\Prueba\farmacia\src\main\java\jul\infraestructura\MedicinaRepositorioTXT.java
+C:\Prueba\farmacia\src\main\java\jul\infraestructura\PacienteRepositorioJSON.java
+C:\Prueba\farmacia\src\main\java\jul\infraestructura\PacienteRepositorioTXT.java
+C:\Prueba\farmacia\src\main\java\jul\presentacion\MedicinaConsola.java
+C:\Prueba\farmacia\src\main\java\jul\presentacion\MedicinaTabla.java
+C:\Prueba\farmacia\src\main\java\jul\presentacion\MedicinaVentana.java
+C:\Prueba\farmacia\src\main\java\jul\presentacion\PacienteConsola.java
